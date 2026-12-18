@@ -250,7 +250,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/07ed2e73-f036-4d0d-97a2-2da13d4099ee" />
 
 # Output:
-![Uploading image.png…]()
+<img width="1910" height="1076" alt="image" src="https://github.com/user-attachments/assets/22ca2206-8d29-4abd-b7c9-e211fc62f8b2" />
 
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
