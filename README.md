@@ -56,11 +56,9 @@
 ### Step 11:
   Stop
 # Program:
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/fe6a21fd-7f0f-4b9f-8c71-59a871e9856d" />
-
-# Output:
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d4ce4cd8-8777-40e2-bd0a-1ce803547df8" />
-
+# Output:
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/fe6a21fd-7f0f-4b9f-8c71-59a871e9856d" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
